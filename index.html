@@ -396,6 +396,25 @@ noscript section{position:relative;z-index:2;max-width:68ch;margin:60px auto;pad
           <li><b>Stability.</b> Worked on keeping the system reliably up.</li>
         </ul>
       </article>
+      <article class="entry">
+        <h2>Backend developer <span>@ Crypto Prop</span></h2>
+        <time>Mar 2023 to Feb 2024</time>
+        <p>A cryptocurrency financial-markets project focused on simulated (paper) trading.</p>
+        <ul>
+          <li><b>Simulation engine.</b> Built backend logic for executing and tracking simulated crypto trades.</li>
+          <li><b>Background jobs.</b> Used Django Signals and Celery Beat for event-driven and scheduled tasks.</li>
+          <li><b>Stack.</b> Django, DRF, PostgreSQL, Django Signals and Celery Beat.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <h2>Backend developer &amp; tester <span>@ VitalTracer</span></h2>
+        <time>Sep 2022 to Nov 2022</time>
+        <p>A disease-research company operating under the supervision of the University of Calgary, Canada.</p>
+        <ul>
+          <li><b>Backend &amp; QA.</b> Worked as both a backend developer and software tester on research software.</li>
+          <li><b>Stack.</b> Pytest and DRF.</li>
+        </ul>
+      </article>
       <h3 class="sec">── education ──</h3>
       <article class="entry edu">
         <h2>MSc, Computer Engineering <span>@ Islamic Azad University of Hamadan</span></h2>
@@ -448,15 +467,15 @@ noscript section{position:relative;z-index:2;max-width:68ch;margin:60px auto;pad
     <div class="body">
       <h3 class="tagh">Technical</h3>
       <ul class="tags">
-        <li>Python</li><li>Django</li><li>DRF</li><li>RESTful API</li><li>OOP</li><li>PostgreSQL</li><li>MongoDB</li>
-        <li>Redis</li><li>Celery</li><li>Docker</li><li>JWT</li><li>Git</li><li>Linux</li><li>Unit tests</li>
+        <li>Python</li><li>Django</li><li>DRF</li><li>RESTful API</li><li>Django Channels</li><li>Django Signals</li><li>OOP</li><li>SQL</li><li>PostgreSQL</li><li>MongoDB</li>
+        <li>Redis</li><li>Celery</li><li>Celery Beat</li><li>Docker</li><li>Nginx</li><li>JWT</li><li>Git</li><li>Linux</li><li>Pytest</li><li>Unit tests</li><li>HTML</li><li>CSS</li>
       </ul>
       <h3 class="tagh">Soft skills</h3>
       <ul class="tags soft">
         <li>Mentoring</li><li>Teamwork</li><li>Creativity</li><li>Leadership</li><li>Adaptability</li>
       </ul>
-      <h3 class="tagh">Language</h3>
-      <ul class="tags"><li>English</li></ul>
+      <h3 class="tagh">Languages</h3>
+      <ul class="tags"><li>Persian (native)</li><li>English</li></ul>
     </div>
   </section>
   <section class="win" id="w-contact" aria-label="Contact">
@@ -561,13 +580,13 @@ const EXPERIENCE = JOBS.map(j =>
   `<div class="job"><span class="w">${j.role}</span> <span class="k">@ ${j.company}</span>  <span class="y">${j.period}</span>\n<span class="d">${j.summary}</span><ul>${j.highlights.map(i => `<li>${i}</li>`).join("")}</ul></div>`).join("");
 
 const SKILLS = [
-  row("lang", "Python, OOP"),
-  row("web", "Django, DRF, RESTful API, JWT"),
+  row("lang", "Python, OOP, SQL, HTML, CSS"),
+  row("web", "Django, DRF, RESTful API, Django Channels, Django Signals, JWT"),
   row("data", "PostgreSQL, MongoDB, Redis"),
-  row("ops", "Docker, Celery, Linux, Git"),
-  row("testing", "Unit tests"),
+  row("ops", "Docker, Nginx, Celery, Celery Beat, Linux, Git"),
+  row("testing", "Pytest, Unit tests"),
   row("soft", "Mentoring, teamwork, creativity, leadership, adaptability"),
-  row("language", "English")
+  row("languages", "Persian (native), English")
 ].join("\n");
 
 const EDUCATION = `<span class="w">MSc, Computer Engineering</span>  <span class="y">2026</span>
@@ -636,9 +655,9 @@ const RESOURCES = {
   "": () => ({ me: "/api/me", skills: "/api/skills", experience: "/api/experience", education: "/api/education", contact: "/api/contact", hire: "POST /api/hire" }),
   me: () => ({ name: "Mahdi Zolfaghari", role: "Backend developer", now: "Mentoring at Maktab Sharif", location: "Tehran", web_developer_since: 2021 }),
   skills: () => ({
-    technical: ["Python", "Django", "DRF", "RESTful API", "OOP", "PostgreSQL", "MongoDB", "Redis", "Celery", "Docker", "JWT", "Git", "Linux", "Unit tests"],
+    technical: ["Python", "Django", "DRF", "RESTful API", "Django Channels", "Django Signals", "OOP", "SQL", "PostgreSQL", "MongoDB", "Redis", "Celery", "Celery Beat", "Docker", "Nginx", "JWT", "Git", "Linux", "Pytest", "Unit tests", "HTML", "CSS"],
     soft: ["Mentoring", "Teamwork", "Creativity", "Leadership", "Adaptability"],
-    languages: ["English"] }),
+    languages: ["Persian (native)", "English"] }),
   experience: () => JOBS,
   education: () => [
     { degree: "MSc, Computer Engineering", school: "Islamic Azad University of Hamadan", year: 2026 },
@@ -668,17 +687,20 @@ function api(method, path) {
 
 const MIGRATE = [
   `<span class="w">Operations to perform:</span>`, `  Apply all migrations: career`, `<span class="w">Running migrations:</span>`,
-  ...["0001_bsc_computer_science_2020", "0002_entered_web_development_2021", "0003_mentor_at_maktab_sharif_2022",
-      "0004_backend_at_salon_20_2023", "0005_backend_at_kateb_2024", "0006_msc_computer_engineering_2026"]
+  ...["0001_bsc_computer_science_2020", "0002_entered_web_development_2021",
+      "0003_backend_at_vitaltracer_2022", "0004_mentor_at_maktab_sharif_2022",
+      "0005_crypto_prop_project_2023", "0006_backend_at_salon_20_2023",
+      "0007_backend_at_kateb_2024", "0008_msc_computer_engineering_2026"]
     .map(m => `  Applying career.${m}... <span class="k">OK</span>`),
   `<span class="d">The next migration is yours to write:</span> <span class="k">curl -X POST /api/hire</span>`];
 const TESTS = [
-  `Found 6 test(s).`, `System check identified no issues (0 silenced).`,
+  `Found 8 test(s).`, `System check identified no issues (0 silenced).`,
   ...["test_refactors_legacy_code", "test_uploads_large_files_in_chunks", "test_integrates_moodle_and_bigbluebutton",
-      "test_connects_payment_gateways", "test_keeps_servers_stable", "test_mentors_new_developers"]
+      "test_connects_payment_gateways", "test_keeps_servers_stable", "test_mentors_new_developers",
+      "test_simulates_crypto_trades", "test_writes_pytest_suites_for_vitaltracer"]
     .map(t => `${t} ... <span class="k">ok</span>`),
   `<span class="d">----------------------------------------------------------------------</span>`,
-  `Ran 6 tests in ${years} years`, `<span class="k">OK</span>`];
+  `Ran 8 tests in ${years} years`, `<span class="k">OK</span>`];
 
 const DOCKER = () => [
   ["NAME", "IMAGE", "STATUS"],
